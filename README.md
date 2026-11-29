@@ -2,6 +2,14 @@
 
 [Play the game](https://cattownfilms.github.io/the-nightmare-next-door-play/)
 
+## v0.21.8-o11-21 — Bex Squirt Gun animation family
+
+Uses the supplied native Run Fire animations in all eight directions, with matching basic Run and stationary Fire takes to keep body proportions and ground placement consistent at transitions. Frame order and authored holds are preserved; Bex’s other weapons, Milo, idle/ready art, weapon cadence, projectiles, hitboxes and saves remain unchanged. No mirrored or generated facings.
+
+Verified in the packed game: all24 new atlas hashes, full animation cycles, Run/Run Fire/Fire joins, real movement/fire inputs and save restore at360×640 and844×390. Browser emulation is not physical-phone acceptance. Every prior runtime art asset is retained unchanged.
+
+Source: `c02084beb81a6826c3cd654fa908a44c557c3bf0` (private). Rollback: `v0.21.8-o11-20-public-1`, Pages commit `e5d1200217be281745bc57b6447a2068169c184b`. Only the validated sanitized runtime archive is published.
+
 ## v0.21.8-o11-20 — performance and recovery fixes
 
 Bounded Alien authored-sheet loading, fewer repeated Wolf route searches, denser Cheerleaderpede spin with unchanged duration, and clearer attack tells and Practice controls. Includes O11-19 acid fade, Cheer rise, results presentation, and Bex throw recovery when movement stops. Existing unfinished Bex/Alien art replacements are not included.
