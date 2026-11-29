@@ -1,8 +1,8 @@
 {
-  "version": "0.21.8-o11-22",
-  "sourceCommit": "58b83eb68269aa13255d06b3b5a6200dbb5df2fe",
-  "sourceBuildSHA256": "cb048c32975fcba914d6692c6e71aefe2641380a28353ab6f5c364524ab67607",
-  "publicIndexSHA256": "6d8688ce474664e873ccdb4b83aa87ebef044d3390af9ab86b37d8ba03ff0051",
-  "archiveSHA256": "11c5626473985e713732de69124b19144d16a2ad17620e1c45492669ddefd3ef",
-  "archiveURL": "https://github.com/cattownfilms/the-nightmare-next-door-play/releases/download/v0.21.8-o11-22-public-1/site-public.tar.gz"
+  "version": "0.21.8-o11-23",
+  "sourceCommit": "c370cea5822de1cfb71741ce0b98c7fa037d4ff6",
+  "sourceBuildSHA256": "43b335e9aeb8a6dc7c05545317a77f12c0c5d59a96353c652f48e48bcdee46e2",
+  "publicIndexSHA256": "802b7a4bd2dff6ad9a219c7d7b3bc39cb074060371d2e3e25dc6e934a447173f",
+  "archiveSHA256": "7edc2f14bed075ccc0916cb7cb0a972dd20883364119634ea4f84a96c7904cd2",
+  "archiveURL": "https://github.com/cattownfilms/the-nightmare-next-door-play/releases/download/v0.21.8-o11-23-public-1/site-public.tar.gz"
 }
