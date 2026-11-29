@@ -2,6 +2,12 @@
 
 [Play the game](https://cattownfilms.github.io/the-nightmare-next-door-play/)
 
+## v0.21.8-o11-22 — Bex Squirt Gun Idle
+
+Replaces only the eight native Squirt Gun Idle takes with the supplied matching character export. Authored130ms holds and59 delivered frames are retained. Published running/firing/ready art, Milo, other weapons, gameplay and saves are unchanged. All8 packed idle selections, complete loops, ground/scale joins, asset hashes, save restore and360×640/844×390 browser layouts passed; physical-phone acceptance is not claimed.
+
+Rollback: `v0.21.8-o11-21-public-1`, Pages commit `298d5d67e40cd3bd3bfa3bec9394191b153f5af8`. Only the sanitized runtime archive is distributed.
+
 ## v0.21.8-o11-21 — Bex Squirt Gun animation family
 
 Uses the supplied native Run Fire animations in all eight directions, with matching basic Run and stationary Fire takes to keep body proportions and ground placement consistent at transitions. Frame order and authored holds are preserved; Bex’s other weapons, Milo, idle/ready art, weapon cadence, projectiles, hitboxes and saves remain unchanged. No mirrored or generated facings.
