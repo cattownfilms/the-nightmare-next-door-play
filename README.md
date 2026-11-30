@@ -2,6 +2,14 @@
 
 [Play the game](https://cattownfilms.github.io/the-nightmare-next-door-play/)
 
+## v0.21.8-o11-24 — Bex native equipment poses
+
+Adds 24 verified native takes from ZIP5: Fire Extinguisher Idle in eight directions, Ready in N/NE/E/SE/S/W/NW, Walk E, and Uzi Idle in eight directions. Preserves original RGBA pixels, baked roots and authored holds. Idle/Ready start on entry and hold their final pose. Existing Squirt Gun, firing, damage, saves and all Hockey Mask artwork remain unchanged. Candidates with unverified visual or attack-phase joins remain on their prior live take.
+
+Verified: all 174 selected frames in the packed renderer, all 24 atlas hashes, movement/fire input, save reopen, portrait/landscape and desktop layouts. Browser emulation is not physical-phone acceptance. Source: `6165362a592600806fbcfec766bcd116fcbf98a2` (private).
+
+Rollback: `v0.21.8-o11-23-public-1`, Pages commit `38801dc07fe3019a90d24fe351ef796b29097657`. Only the validated sanitized runtime archive is distributed.
+
 ## v0.21.8-o11-23 — Bex Squirt Gun ZIP (4)
 
 Replaces all 32 supplied native Idle, Run, Fire and Run Fire takes in eight directions. Preserves the export's baked pixels, roots and holds; no second raster resize or centering. Frame-specific nozzle points align water with the new gun poses, including diagonal and independently aimed moving fire. Other actors, weapons, unsupplied actions, gameplay values and saves remain unchanged.
